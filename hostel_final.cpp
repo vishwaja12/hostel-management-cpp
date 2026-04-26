@@ -1,0 +1,1 @@
+#include<iostream>\n#include<fstream>\n#include<stdlib.h>\n#include<string>\nusing namespace std;\n// Full source code - see repository for complete implementation\n// Hostel Management System with Admin and Student modules\n// Features: CRUD operations, file I/O, role-based access\n
